@@ -1,0 +1,1 @@
+Project source scaffold provided for personal educational use. Verify licenses for any third-party assets added later. No third-party images are bundled in this initial build.

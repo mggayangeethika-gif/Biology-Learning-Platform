@@ -1,0 +1,10 @@
+{
+  "name": "BioSphere Biology Learning Platform",
+  "short_name": "BioSphere",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4f7f2",
+  "theme_color": "#173f32",
+  "description": "Offline-first learning for Biology, Botany and Zoology.",
+  "icons": []
+}
